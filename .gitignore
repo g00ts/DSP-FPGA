@@ -1,0 +1,18 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.tmp
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.hw/
+*.xpr.user
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
